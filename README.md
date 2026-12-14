@@ -25,7 +25,7 @@ My goal is to continue developing practical analytical solutions that help organ
 
 | Degree / Field | Institution | Status |
 |---|---|---|
-| Business Analytics | Purdue University | Current Student |
+| Business Analytics | Purdue University | Senior |
 
 ---
 
