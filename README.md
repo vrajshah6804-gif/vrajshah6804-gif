@@ -105,11 +105,16 @@ An interactive data analytics project exploring preliminary birth and natality i
 
 ---
 
+
 ## 📫 Connect With Me
 
-🔗 [GitHub Profile](https://github.com/vrajshah6804-gif)
+I'm always open to connecting with professionals, recruiters, and students interested in business analytics, artificial intelligence, and technology.
 
-I'm interested in opportunities to apply analytics, technology, and problem-solving skills to real-world business challenges.
+📧 **Purdue Email:** [shah882@purdue.edu](mailto:shah882@purdue.edu)
+
+💼 **LinkedIn:** [Vraj Shah](https://www.linkedin.com/in/vraj-shah-258aa8326/)
+
+💻 **GitHub:** [vrajshah6804-gif](https://github.com/vrajshah6804-gif)
 
 ---
 
